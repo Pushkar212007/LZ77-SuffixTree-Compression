@@ -25,6 +25,7 @@ To efficiently find repeated substrings, this project uses a **simplified suffix
 
 ## 📁 Project Structure
 
+```text
 LZ77-SuffixTree-Compression/
 │
 ├── src/
@@ -43,7 +44,7 @@ LZ77-SuffixTree-Compression/
 ├── README.md
 ├── LICENSE
 └── .gitignore
-
+```
 
 ## ⚙️ Algorithm
 
